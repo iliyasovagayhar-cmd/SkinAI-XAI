@@ -1,0 +1,1 @@
+Place your SkinAI_XAI_final.pth file in this folder.
